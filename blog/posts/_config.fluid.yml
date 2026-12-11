@@ -237,6 +237,7 @@ custom_js:
 # The usage is the same as custom_js
 custom_css:
   - /css/side-project-cards.css
+  - /css/navbar.css
 
 # 网页访问统计
 # Analysis of website visitors
@@ -344,6 +345,7 @@ navbar:
   menu:
     - { key: "home", link: "/", icon: "iconfont icon-home-fill" }
     - { key: "guide", name: "阅读地图", link: "/guide/", icon: "iconfont icon-bookmark-fill" }
+    - { key: "ai-column", name: "AI 专栏", link: "/ai-column/", icon: "iconfont icon-category-fill" }
     - { key: "side-projects", name: "Side Project", link: "/side-projects/", icon: "iconfont icon-git-repository-fill" }
     - { key: "about", link: "/about/", icon: "iconfont icon-user-fill" }
     #- { key: "links", link: "/links/", icon: "iconfont icon-link-fill" }
