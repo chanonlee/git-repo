@@ -8,7 +8,7 @@ tags:
   - 中间件
   - 限流
   - 性能分析
-categories: AI 专栏
+categories: 随手记
 ---
 
 <div style="font-size: 0.9em; color: #8a8a8a; line-height: 1.7;">
